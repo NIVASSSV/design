@@ -1,0 +1,68 @@
+* {
+  background-color: hsl(215, 49%, 15%);
+  color: aliceblue;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  padding: 20px;
+}
+
+span {
+  color: hsl(215, 51%, 70%);
+}
+
+p {
+  color: hsl(215, 51%, 70%);
+  font-size: large;
+  font-weight:30;
+}
+
+.box .card {
+  width: 25%;
+  padding: 30px 30px;
+  background-color: hsl(216, 50%, 16%);
+  border-radius: 10px;
+}
+
+.box .card > img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  /* margin-left: 200px; */
+}
+
+.card .para > span {
+  display: flex;
+  margin-top: 20px;
+}
+.card .time {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card .time > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card .icons {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card .icons img {
+  margin-right: 10px;
+}
+.card .icons p {
+  color: aliceblue;
+}
